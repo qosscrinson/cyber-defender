@@ -60,7 +60,7 @@ flowchart TD
 Три маршрута чтения под разные роли:
 
 1. Новичок: [[MaxPatrol_VM_Введение]] → [[MaxPatrol_VM_Активы_Основы]] → ветка PDQL по порядку номеров.
-2. Практик, изучающий язык: [[06_pdql_language]] → [[10_filter_select_order]] → [[13_case_missing_kb_patch]].
+2. Практик, изучающий язык: [[06_pdql_language]] → [[MaxPatrol_VM_Порядок_Фильтров]] → [[13_case_missing_kb_patch]].
 3. Руководитель процесса: [[MaxPatrol_VM_Активы_Основы]] → [[19_vuln_statuses_lifecycle]] → [[20_remediation_exclusion_policies]] → [[21_dashboards_widgets]].
 
 ## 5. Для ИБ
@@ -82,9 +82,9 @@ flowchart TD
 - [[07b_host_contexts_hierarchy]]
 - [[08_base_classes_query]]
 - [[09_aliases_table_ops]]
-- [[10_filter_select_order]]
-- [[11_qsearch]]
-- [[12_pdql_practice_cases]]
+- [[MaxPatrol_VM_Порядок_Фильтров]]
+- [[MaxPatrol_VM_QSearch]]
+- [[MaxPatrol_VM_Практические_Кейсы_PDQL]]
 - [[13_case_missing_kb_patch]]
 - [[14_grouping_os_software]]
 - [[15_bruteforce_dictionaries]]
