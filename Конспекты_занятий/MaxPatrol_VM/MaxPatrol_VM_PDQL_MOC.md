@@ -61,7 +61,7 @@ flowchart TD
 
 1. Новичок: [[MaxPatrol_VM_Введение]] → [[MaxPatrol_VM_Активы_Основы]] → ветка PDQL по порядку номеров.
 2. Практик, изучающий язык: [[06_pdql_language]] → [[MaxPatrol_VM_Порядок_Фильтров]] → [[13_case_missing_kb_patch]].
-3. Руководитель процесса: [[MaxPatrol_VM_Активы_Основы]] → [[19_vuln_statuses_lifecycle]] → [[20_remediation_exclusion_policies]] → [[21_dashboards_widgets]].
+3. Руководитель процесса: [[MaxPatrol_VM_Активы_Основы]] → [[19_vuln_statuses_lifecycle]] → [[20_remediation_exclusion_policies]] → [[MaxPatrol_VM_Дашборды_Виджеты]].
 
 ## 5. Для ИБ
 - Синтаксис в примерах кластера сверялся с открытыми источниками, но перед применением на живой системе проверяйте по официальной документации вендора — интерфейс продукта меняется между версиями.
@@ -93,9 +93,9 @@ flowchart TD
 - [[MaxPatrol_VM_Экземпляры_Уязвимостей]]
 - [[19_vuln_statuses_lifecycle]]
 - [[20_remediation_exclusion_policies]]
-- [[21_dashboards_widgets]]
+- [[MaxPatrol_VM_Дашборды_Виджеты]]
 - [[22_role_based_access]]
-- [[23_siem_mpm_shared_assets]]
+- [[MaxPatrol_VM_SIEM_MPM_Общая_База]]
 - [[24_limits_roadmap]]
 - [[25_qna]]
 - [[91_moc_practice]]
