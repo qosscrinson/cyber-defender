@@ -1,9 +1,18 @@
 ---
 title: MITRE_ATTCK
-tags: [ИБ, атака, тактика, техника, стандарт, база_знаний]
-aliases: [MITRE, ATT&CK, Adversarial_Tactics_Techniques_and_Common_Knowledge]
+tags:
+  - ИБ
+  - атака
+  - тактика
+  - техника
+  - стандарт
+  - база_знаний
+aliases:
+  - MITRE
+  - ATT&CK
+  - Adversarial_Tactics_Techniques_and_Common_Knowledge
 created: 2026-11-16
-course: ИБ
+course: Киберзащитник
 ---
 
 > [!abstract] Кратко

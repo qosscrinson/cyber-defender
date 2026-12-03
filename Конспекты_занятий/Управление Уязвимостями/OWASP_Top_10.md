@@ -1,12 +1,23 @@
 ---
 title: OWASP_Top_10
-tags: [ИТ, ИБ, веб, уязвимости, OWASP, AppSec]
-aliases: [OWASP, Топ_10_OWASP, OWASP_Top_Ten, OWASP_2025, Классификация_рисков_веб]
+tags:
+  - ИТ
+  - ИБ
+  - веб
+  - уязвимости
+  - OWASP
+  - AppSec
+aliases:
+  - OWASP
+  - Топ_10_OWASP
+  - OWASP_Top_Ten
+  - OWASP_2025
+  - Классификация_рисков_веб
 created: 2026-11-16
 updated: 2026-12-03
-course: Управление уязвимостями
+course: Киберзащитник
 sources:
-  - "OWASP Top 10:2025 (финальная редакция, январь 2026)"
+  - OWASP Top 10:2025 (финальная редакция, январь 2026)
 ---
 
 # OWASP Top 10
